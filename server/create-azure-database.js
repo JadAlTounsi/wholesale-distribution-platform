@@ -3,9 +3,9 @@ import mysql2 from "mysql2/promise";
 const dbName = process.env.AZURE_DB_NAME || "distrohub";
 
 const connection = await mysql2.createConnection({
-    host: process.env.AZURE_DB_HOST,
-    user: process.env.AZURE_DB_USER,
-    password: process.env.AZURE_DB_PASSWORD,
+    host: process.env.DB_HOST,
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
     ssl: { rejectUnauthorized: true }
 });
 
